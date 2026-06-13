@@ -1,0 +1,8 @@
+{
+  "name": "Jonas CS Exit Exam Prep",
+  "description": "Comprehensive Ethiopian CS Exit Exam Preparation and AI Tutor platform including 2016, 2017, and 2018 national exit exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
